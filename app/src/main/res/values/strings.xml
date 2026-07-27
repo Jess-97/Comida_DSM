@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Catalogo</string>
+    <string name="welcome_message">Bienvenido a mi app</string>
+    <string name="search">Buscar</string>
+
+    <string-array name="dish_names">
+        <item>Hamburguesa Clásica</item>
+        <item>Papas Fritas</item>
+        <item>Taco de Pollo</item>
+        <item>Refresco</item>
+        <item>Pizza Personal</item>
+        <item>Burrito de Carne</item>
+        <item>Alitas BBQ</item>
+        <item>Nachos con Queso</item>
+        <item>Aros de Cebolla</item>
+        <item>Ensalada César</item>
+        <item>Dedos de Queso</item>
+        <item>Limonada</item>
+        <item>Agua Mineral</item>
+        <item>Jugo de Naranja</item>
+        <item>Café Frío</item>
+    </string-array>
+
+    <string-array name="dish_descriptions">
+        <item>Jugosa hamburguesa con queso, lechuga y tomate.</item>
+        <item>Crujientes papas doradas, servidas calientes.</item>
+        <item>Taco de pollo sazonado con cebolla y cilantro.</item>
+        <item>Refresco de 350 ml.</item>
+        <item>Pizza individual con queso mozzarella y pepperoni.</item>
+        <item>Burrito relleno de carne, frijoles y salsa.</item>
+        <item>Alitas de pollo bañadas en salsa BBQ.</item>
+        <item>Totopos cubiertos de queso fundido y jalapeños.</item>
+        <item>Aros de cebolla empanizados y crujientes.</item>
+        <item>Lechuga fresca con aderezo césar y crutones.</item>
+        <item>Palitos de queso mozzarella empanizados.</item>
+        <item>Limonada natural bien fría.</item>
+        <item>Botella de agua mineral 500 ml.</item>
+        <item>Jugo natural de naranja recién exprimido.</item>
+        <item>Café helado con un toque de canela.</item>
+    </string-array>
+
+    <string-array name="dish_prices">
+        <item>$3.50</item>
+        <item>$1.50</item>
+        <item>$2.00</item>
+        <item>$0.80</item>
+        <item>$4.00</item>
+        <item>$3.75</item>
+        <item>$4.50</item>
+        <item>$3.00</item>
+        <item>$2.25</item>
+        <item>$2.75</item>
+        <item>$2.50</item>
+        <item>$1.25</item>
+        <item>$1.00</item>
+        <item>$1.50</item>
+        <item>$1.75</item>
+    </string-array>
+
+    <!-- Nombres de las imágenes (sin extensión) -->
+    <string-array name="dish_images">
+        <item>hamburguesa</item>
+        <item>papas</item>
+        <item>taco</item>
+        <item>refresco</item>
+        <item>pizza</item>
+        <item>burrito</item>
+        <item>alitas</item>
+        <item>nachos</item>
+        <item>cebolla</item>
+        <item>ensalada</item>
+        <item>quesofrito</item>
+        <item>limonada</item>
+        <item>agua</item>
+        <item>jugo</item>
+        <item>cafe</item>
+    </string-array>
+
+    <string-array name="dish_categories">
+        <item>Platos fuertes</item>
+        <item>Entradas</item>
+        <item>Platos fuertes</item>
+        <item>Bebidas</item>
+        <item>Platos fuertes</item>
+        <item>Platos fuertes</item>
+        <item>Platos fuertes</item>
+        <item>Entradas</item>
+        <item>Entradas</item>
+        <item>Entradas</item>
+        <item>Entradas</item>
+        <item>Bebidas</item>
+        <item>Bebidas</item>
+        <item>Bebidas</item>
+        <item>Bebidas</item>
+    </string-array>
+
+    <string-array name="tab_categories">
+        <item>Todos</item>
+        <item>Entradas</item>
+        <item>Platos fuertes</item>
+        <item>Bebidas</item>
+    </string-array>
+
+    <plurals name="results_count">
+        <item quantity="one">%d platillo encontrado</item>
+        <item quantity="other">%d platillos encontrados</item>
+    </plurals>
+</resources>
